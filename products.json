@@ -1,0 +1,380 @@
+[
+    {
+         "id": "nike-hoodie-1",
+    "name": "Nike hoodie",
+    "price": 135,
+        "image": "imeg/hoodie1.png",
+        "category": "outerwear",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "details": [
+      "100% cotton",
+      "Oversized fit",
+      "Made in Vietnam",
+      "Nike original"
+    ]
+    },
+    {
+        "id": "adidas-hoodie",
+        "name": "Adidas hoodie",
+        "price": 120,
+        "image": "imeg/adidas2.png",
+        "category": "outerwear",
+        "sizes": ["S", "M", "L"],
+        "details": [
+            "Soft fleece",
+            "Regular fit",
+            "Made in Turkey"
+        ]
+    },
+    {
+        "id": "puma-jacket-1",
+        "name": "Puma jacket",
+        "price": 150,
+        "image": "imeg/puma_jacket1.png",
+        "category": "outerwear",
+        "sizes": ["M", "L", "XL"],
+        "details": [
+            "Water-resistant",
+            "Lightweight",
+            "Made in China"
+        ]
+    },
+    {
+        "id": "nike-tshirt-1",
+        "name": "Nike T-shirt",
+        "price": 45,
+        "image": "imeg/nike_tshirt1.png",
+        "category": "tshirts",
+        "sizes": ["S", "M", "L", "XL"],
+        "details": [
+            "100% cotton",
+            "Slim fit",
+            "Made in Vietnam"
+        ]
+    },
+    {
+        "id": "adidas-shirt-1",
+        "name": "Adidas shirt",
+        "price": 55,
+        "image": "imeg/adidas_shirt1.png",
+        "category": "shirts",
+        "sizes": ["M", "L", "XL"],
+        "details": [
+            "Breathable fabric",
+            "Regular fit",
+            "Made in Turkey"
+        ]
+    },
+    {
+        "id": "levis-jeans-1",
+        "name": "Levis Jeans",
+        "price": 80,
+        "image": "imeg/levis_jeans1.png",
+        "category": "pants",
+        "sizes": ["S", "M", "L", "XL"],
+        "details": [
+            "Denim",
+            "Slim fit",
+            "Made in USA"
+        ]
+    },
+    {
+        "id": "nike-cap-1",
+        "name": "Nike Cap",
+        "price": 25,
+        "image": "imeg/nike_cap1.png",
+        "category": "hats",
+        "sizes": ["One size"],
+        "details": [
+            "Adjustable strap",
+            "100% cotton",
+            "Made in China"
+        ]
+    },
+    {
+        "id": "crocs-classic-1",
+        "name": "Crocs Classic",
+        "price": 50,
+        "image": "imeg/crocs_classic1.png",
+        "category": "crocs",
+        "sizes": ["38", "39", "40", "41", "42", "43"],
+        "details": [
+            "Lightweight",
+            "Easy to clean",
+            "Made in Vietnam"
+        ]
+    },
+    {
+        "id": "adidas-bag-1",
+        "name": "Adidas Backpack",
+        "price": 65,
+        "image": "imeg/adidas_bag1.png",
+        "category": "accessories",
+        "sizes": ["One size"],
+        "details": [
+            "Durable material",
+            "Multiple compartments",
+            "Made in China"
+        ]
+    },
+    {
+        "id": "nike-tshirt-2",
+        "name": "Nike Graphic T-shirt",
+        "price": 50,
+        "image": "imeg/nike_tshirt2.png",
+        "category": "tshirts",
+        "sizes": ["S", "M", "L", "XL"],
+        "details": [
+            "Graphic print",
+            "Regular fit",
+            "Made in Vietnam"
+        ]
+    },
+{
+    "id": "puma-sneakers-1",
+    "name": "Puma Sneakers",
+    "price": 110,
+    "image": "imeg/puma_sneakers1.png",
+    "category": "shoes",
+    "sizes": ["39", "40", "41", "42", "43", "44"],
+    "details": [
+        "Breathable mesh",
+        "Rubber sole",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "nike-joggers-1",
+    "name": "Nike Joggers",
+    "price": 70,
+    "image": "imeg/nike_joggers1.png",
+    "category": "pants",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Elastic waistband",
+        "Slim fit",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "adidas-shorts-1",
+    "name": "Adidas Shorts",
+    "price": 40,
+    "image": "imeg/adidas_shorts1.png",
+    "category": "shorts",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Lightweight fabric",
+        "Regular fit",
+        "Made in Turkey"
+    ]
+},
+{
+    "id": "nike-windbreaker-1",
+    "name": "Nike Windbreaker",
+    "price": 140,
+    "image": "imeg/nike_windbreaker1.png",
+    "category": "outerwear",
+    "sizes": ["M", "L", "XL"],
+    "details": [
+        "Windproof",
+        "Water-repellent",
+        "Made in China"
+    ]
+},
+{
+    "id": "adidas-beanie-1",
+    "name": "Adidas Beanie",
+    "price": 30,
+    "image": "imeg/adidas_beanie1.png",
+    "category": "hats",
+    "sizes": ["One size"],
+    "details": [
+        "Soft knit",
+        "Warm material",
+        "Made in China"
+    ]
+},
+{
+    "id": "nike-socks-1",
+    "name": "Nike Socks (3 Pack)",
+    "price": 20,
+    "image": "imeg/nike_socks1.png",
+    "category": "accessories",
+    "sizes": ["38–42", "43–46"],
+    "details": [
+        "Breathable fabric",
+        "Elastic support",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "street-tshirt-7",
+    "name": "Urban Shadow Tee 1",
+    "price": 39,
+    "image": "imeg/street_tshirt7.png",
+    "category": "tshirts",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Oversized fit",
+        "Matte print",
+        "Streetwear style",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "street-tshirt-8",
+    "name": "Midnight Logo Tee 2",
+    "price": 42,
+    "image": "imeg/street_tshirt8.png",
+    "category": "tshirts",
+    "sizes": ["M", "L", "XL"],
+    "details": [
+        "Front logo print",
+        "Heavy cotton",
+        "Relaxed fit",
+        "Made in Turkey"
+    ]
+},
+{
+    "id": "street-tshirt-9",
+    "name": "Concrete Vibes Tee 3",
+    "price": 44,
+    "image": "imeg/street_tshirt9.png",
+    "category": "tshirts",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "details": [
+        "Back graphic",
+        "Oversized fit",
+        "Premium cotton",
+        "Made in China"
+    ]
+},
+{
+    "id": "street-tshirt-10",
+    "name": "Neon Pulse Tee 4",
+    "price": 46,
+    "image": "imeg/street_tshirt10.png",
+    "category": "tshirts",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Neon print",
+        "Regular fit",
+        "Soft fabric",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "street-tshirt-11",
+    "name": "Minimal Core Tee 5",
+    "price": 34,
+    "image": "imeg/street_tshirt11.png",
+    "category": "tshirts",
+    "sizes": ["S", "M", "L"],
+    "details": [
+        "Minimal design",
+        "Slim fit",
+        "Lightweight cotton",
+        "Made in Turkey"
+    ]
+},
+{
+    "id": "street-tshirt-12",
+    "name": "Urban Script Tee 6",
+    "price": 41,
+    "image": "imeg/street_tshirt12.png",
+    "category": "tshirts",
+    "sizes": ["M", "L", "XL"],
+    "details": [
+        "Typography print",
+        "Oversized fit",
+        "Dense cotton",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "street-shirt-1",
+    "name": "Urban Line Shirt 1",
+    "price": 55,
+    "image": "imeg/street_shirt1.png",
+    "category": "shirts",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Breathable cotton",
+        "Regular fit",
+        "Urban casual style",
+        "Made in Turkey"
+    ]
+},
+{
+    "id": "street-shirt-2",
+    "name": "Midnight Check Shirt 2",
+    "price": 60,
+    "image": "imeg/street_shirt2.png",
+    "category": "shirts",
+    "sizes": ["M", "L", "XL"],
+    "details": [
+        "Checked pattern",
+        "Relaxed fit",
+        "Soft fabric",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "street-shirt-3",
+    "name": "Concrete Casual Shirt 3",
+    "price": 58,
+    "image": "imeg/street_shirt3.png",
+    "category": "shirts",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Minimal design",
+        "Slim fit",
+        "Lightweight cotton",
+        "Made in Turkey"
+    ]
+},
+{
+    "id": "street-shirt-4",
+    "name": "Oversize Flow Shirt 4",
+    "price": 62,
+    "image": "imeg/street_shirt4.png",
+    "category": "shirts",
+    "sizes": ["M", "L", "XL", "XXL"],
+    "details": [
+        "Oversized fit",
+        "Dropped shoulders",
+        "Streetwear style",
+        "Made in China"
+    ]
+},
+{
+    "id": "street-shirt-5",
+    "name": "Urban Stripe Shirt 5",
+    "price": 65,
+    "image": "imeg/street_shirt5.png",
+    "category": "shirts",
+    "sizes": ["S", "M", "L"],
+    "details": [
+        "Vertical stripes",
+        "Regular fit",
+        "Breathable fabric",
+        "Made in Vietnam"
+    ]
+},
+{
+    "id": "street-shirt-6",
+    "name": "Minimal Core Shirt 6",
+    "price": 52,
+    "image": "imeg/street_shirt6.png",
+    "category": "shirts",
+    "sizes": ["S", "M", "L", "XL"],
+    "details": [
+        "Clean design",
+        "Slim fit",
+        "Soft cotton",
+        "Made in Turkey"
+    ]
+}
+
+]

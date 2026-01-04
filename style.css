@@ -1,0 +1,250 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f3f3f3;
+            font-family: "Poppins", sans-serif;
+        }
+
+        /* ---------------- HEADER ---------------- */
+        header {
+            background-color: #111;
+            display: flex;
+            align-items: center;
+            padding: 18px 40px;
+            color: white;
+            border-bottom: 3px solid #0084ff;
+        }
+
+        .logo img{
+            width: 80px;
+            height: 80px;
+            background-color: #f7f7f7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ccc;
+        }
+
+        .title {
+            flex: 1;
+            text-align: center;
+            font-size: 40px;
+            font-weight: 400;
+        }
+
+        .right-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .search-box {
+            background-color: #dcdcdc;
+            height: 22px;
+            width: 150px;
+            border-radius: 20px;
+        }
+
+        .icons span {
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        /* ---------------- NAVIGATION ---------------- */
+        nav {
+            background-color: #e9e4dc;
+            padding: 12px 0;
+            font-size: 16px;
+            border-bottom: 2px solid #c1b7ac;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #383532;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------------- MAIN CONTENT ---------------- */
+        .content {
+            background-color: #ded9d1;
+            width: 90%;
+            margin: 30px auto;
+            padding: 40px;
+        }
+
+        .section {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .left-img img {
+            width: 380px;
+            border-radius: 4px;
+        }
+
+        .products {
+            display: flex;
+            gap: 26px;
+            align-items: center;
+        }
+
+        .arrow {
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .card {
+            background-color: #fff;
+            width: 210px;
+            padding: 12px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .card-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .more-btn {
+            margin-top: 20px;
+            border: 1px solid #000;
+            padding: 10px 40px;
+            background-color: #ded9d1;
+            cursor: pointer;
+        }
+
+
+
+.details {
+    margin-top: 20px;
+    width: 300px;
+}
+
+.details-toggle {
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.details-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.3s;
+    opacity: 0;
+}
+
+.details-content.open {
+    max-height: 200px;
+    opacity: 1;
+}
+
+.arrow {
+    transition: transform 0.3s;
+}
+
+.arrow.rotate {
+    transform: rotate(180deg);
+}
+
+
+
+.content .section {
+  display: flex;
+  gap: 40px;
+  margin: 50px;
+}
+
+.left-img {
+  flex: 0 0 420px; /* статична ширина */
+}
+
+.left-img img {
+  width: 100%;
+  display: block;
+}
+
+.products-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+
+
+.products-grid {
+    width: 100%;
+    display: flex;             /* розташування в рядок */
+    overflow-x: auto;          /* горизонтальний скрол */
+    scroll-behavior: smooth;   /* плавна прокрутка */
+    gap: 16px;                 /* відступ між картками */
+    padding: 10px;
+    scroll-snap-type: x mandatory; /* опційно для "прилипаючого" скролу */
+}
+
+.products-grid::-webkit-scrollbar {
+    height: 8px;               /* висота скролу */
+}
+
+.card {
+    flex: 0 0 auto;            /* картки не стискаються, не розтягуються */
+    width: 200px;               /* ширина картки */
+    scroll-snap-align: start;   /* для "прилипання" до картки */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    background: #fff;
+    text-align: center;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.left-arrow {
+  left: -20px;
+}
+
+.right-arrow {
+  right: -20px;
+}
+
+.more-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: none;
+  border: 1px solid #111;
+  cursor: pointer;
+}

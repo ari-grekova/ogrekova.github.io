@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* ===== Header ===== */
+.header {
+    background: #111;
+    color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 26px;
+}
+
+.header a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.header a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* ===== Cart Layout ===== */
+.cart {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== Cart List ===== */
+.cart-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.cart-list li {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-list li:last-child {
+    border-bottom: none;
+}
+
+.cart-list img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-info h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.cart-item-info p {
+    font-size: 14px;
+    color: #666;
+}
+
+.cart-item-price {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* ===== Footer ===== */
+.cart-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #eee;
+    padding-top: 20px;
+}
+
+.cart-footer p {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#totalPrice {
+    color: #000;
+}
+
+/* ===== Button ===== */
+#orderBtn {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 14px 36px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#orderBtn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+/* ===== Empty cart ===== */
+.cart-list:empty::after {
+    content: "Your cart is empty 🖤";
+    display: block;
+    text-align: center;
+    padding: 40px 0;
+    color: #777;
+    font-size: 18px;
+}

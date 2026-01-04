@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UrbanDrop – Item</title>
+    <link rel="stylesheet" href="item.css">
+</head>
+<body>
+
+<header class="header">
+     <div class="header-top">
+        <img src="imeg/logo.png" alt="UrbanDrop logo" class="logo-img">
+        <a href="main.html"><h1 class="logo-text">UrbanDrop</h1></a>
+
+        <input id="searchInput" class="search" type="text" placeholder="Search...">
+
+        <div class="icons">
+            <button id="searchBtn" class="icon-btn">🔍</button>
+            <button id="accountBtn" class="icon-btn">👤</button>
+            <button id="cartBtn" class="icon-btn">🛒</button>
+        </div>
+    </div>
+
+    <nav class="nav">
+        <a href="category.html?cat=bestsellers">Bestsellers</a>
+        <a href="category.html?cat=shirts">Shirts & Tops</a>
+        <a href="category.html?cat=outerwear">Outerwear</a>
+        <a href="category.html?cat=tshirts">T-shirts</a>
+        <a href="category.html?cat=pants">Pants</a>
+        <a href="category.html?cat=accessories">Accessories</a>
+        <a href="category.html?cat=crocs">Crocs</a>
+        <a href="category.html?cat=hats">Hats</a>
+    </nav>
+</header>
+
+<main class="product">
+
+    <!-- IMAGE -->
+    <section class="image">
+        <img id="productImage" src="" alt="">
+    </section>
+
+    <!-- INFO -->
+    <section class="info">
+        <h1 id="productTitle" class="product-title"></h1>
+        <p id="productPrice" class="price"></p>
+
+        <!-- SIZES -->
+        <div class="sizes-block">
+            <p class="label">size</p>
+            <div id="sizes" class="sizes"></div>
+        </div>
+
+        <!-- DETAILS -->
+        <div class="details">
+            <button class="details-toggle" type="button">
+                details <span class="arrow">▼</span>
+            </button>
+
+            <div id="detailsContent" class="details-content"></div>
+        </div>
+
+        <!-- ADD -->
+        <button id="addBtn" class="add-btn">Add</button>
+    </section>
+
+</main>
+
+<!-- ПОРЯДОК ВАЖЛИВИЙ -->
+<script src="item.js"></script>
+</body>
+</html>
+
+
+
+
